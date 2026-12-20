@@ -104,3 +104,5 @@
  Capítulo 24 Aula 04 – Criando caixas de texto e de senha
  Capítulo 24 Aula 05 – Elementos number, month, date e time em formulários HTML
  Capítulo 24 Aula 06 – Compatibilidade com navegadores
+ Capítulo 24 Aula 07 – Formulários com telefone e e-mail
+ 
